@@ -136,7 +136,7 @@ class Product < UIElement
     end
     def update_data new_data
         @product_id = new_data['id']
-        @sub_element[:name] = new_data['name']
+        @sub_element[:name].string = new_data['name']
     end
     def list_constraint parent_rect
         Rectangle2.new(0, 0, parent_rect.width, 100)
