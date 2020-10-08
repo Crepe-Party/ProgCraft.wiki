@@ -109,7 +109,7 @@ class Product < UIElement
     include Listable
     def build
         @sub_elements[:name] = Text.new(@root, "..."){@rectangle.relative_to(width: -50)}
-        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50, width: 50)}
+        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50).assign!(width: 50)}
     end
 end
 ```
@@ -119,7 +119,7 @@ class Product < UIElement
     include Listable
     def build
         @sub_elements[:name] = Text.new(@root, "..."){@rectangle.relative_to(width: -50)}
-        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50, width: 50)}
+        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50).assign!(width: 50)}
     end
     def list_constraint parent_rect
         Rectangle2.new(0, 0, parent_rect.width, 100)
@@ -132,7 +132,7 @@ class Product < UIElement
     include Listable
     def build
         @sub_elements[:name] = Text.new(@root, "..."){@rectangle.relative_to(width: -50)}
-        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50, width: 50)}
+        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50).assign!(width: 50)}
     end
     def update_data new_data
         @product_id = new_data['id']
