@@ -78,7 +78,86 @@ For this section, we will create a simple element containing a button that incre
             end
         end
     ```
+## Make an element scrollable
+To make an element scrollable, simply make it inherit from the `Scrollable` class instead of UIElement.
+```ruby
+    class RightMenu < Scrollable
+    end
+```
+You can then choose the direction and if scroll button should be shown by defining those methods.
+```ruby
+    class RightMenu < Scrollable
+        def vertical?
+            true
+        end
+        def scroll_buttons?
+            false
+        end
+    end
+```
+To allow the sub elements to move with the scroll, you need to use `@scroll_rect` instead of `@rectangle` when defining the sub elements constraints.
 
+## Create a list of repeating elements
+For this example we will build a list of products with a view button.
+
+First you need to create the element that will be repeated.
+
+The element must include the Listable module.
+
+```ruby
+class Product < UIElement
+    include Listable
+    def build
+        @sub_elements[:name] = Text.new(@root, "..."){@rectangle.relative_to(width: -50)}
+        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50, width: 50)}
+    end
+end
+```
+Listable elements contraints are not fully defined by the parent, they are defined by the element itself by using the `list_constraint` method. Here our product is going to use the full list width but only 100px in height.
+```ruby
+class Product < UIElement
+    include Listable
+    def build
+        @sub_elements[:name] = Text.new(@root, "..."){@rectangle.relative_to(width: -50)}
+        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50, width: 50)}
+    end
+    def list_constraint parent_rect
+        Rectangle2.new(0, 0, parent_rect.width, 100)
+    end
+end
+```
+Next we will define what should append when the data changes by using `update_data`
+```ruby
+class Product < UIElement
+    include Listable
+    def build
+        @sub_elements[:name] = Text.new(@root, "..."){@rectangle.relative_to(width: -50)}
+        @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50, width: 50)}
+    end
+    def update_data new_data
+        @product_id = new_data['id']
+        @sub_element[:name] = new_data['name']
+    end
+    def list_constraint parent_rect
+        Rectangle2.new(0, 0, parent_rect.width, 100)
+    end
+end
+```
+
+Now we will create a list containing our products
+```ruby
+class ProductsPage < UIElement
+    def build
+        @sub_elements[:products_list] = List.new(@root, Product, direction: :vertical, spacing: 10, start_offset: 10)
+        #set data for example
+        @sub_elements[:products_list].data = [
+            {id: 1, name: "Saucisse"},
+            {id: 2, name: "Tomate"},
+            {id: 3, name: "Ciseaux"},
+        ]
+    end
+end
+```
 
 # How do they work (technical)
 they don't
