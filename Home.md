@@ -1,6 +1,7 @@
 Welcome to the ProgCraft wiki!
 
 # Project Documentation
+- **[Game Install](game-install)**
 ## Analyse :
 - **[Design model](Design-model)**
 - **[Class Diagram](Class-Diagram)**
