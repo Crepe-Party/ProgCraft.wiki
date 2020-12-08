@@ -1,4 +1,7 @@
-![class diagram](./images/Game.png)
-![class diagram](./images/GameObjects.png)
-![class diagram](./images/InterfaceElements.png)
-![class diagram](./images/LevelCreator.png)
+# Editor diagram
+![gameDiagram](images/ClassDiagram/Editor.png)
+[Link to open image with full size](images/ClassDiagram/Game.png)
+
+# Game diagram
+![gameDiagram](images/ClassDiagram/Game.png)
+[Link to open image with full size](images/ClassDiagram/Game.png)
