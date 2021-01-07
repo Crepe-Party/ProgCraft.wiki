@@ -13,5 +13,5 @@ mini_portal2 is linked some gem. you have to uninstall your gems with the comman
 `gem uninstall --all`  
 After uninstall, reinstall `gosu`, `ocra`, `fxruby` and retry the intallation.
 
-if you have un error with `libssp-0.dll`, add the next flag on your command:  
+if you have an error with `libssp-0.dll`, add the next flag on your command:  
 `--dll ruby_builtin_dlls/libssp-0.dll`
