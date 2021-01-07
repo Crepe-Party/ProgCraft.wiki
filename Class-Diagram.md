@@ -11,8 +11,8 @@
 [Link to open image with full size](images/ClassDiagram/Game.png)
 
 # UIElement
-![EventsManager](images/ClassDiagram/UIElement.png)
-[Link to open image with full size](images/ClassDiagram/UIElement.png)
+![EventsManager](images/ClassDiagram/UiElement.png)
+[Link to open image with full size](images/ClassDiagram/UiElement.png)
 
 # Events Manager
 ![EventsManager](images/ClassDiagram/EventsManager.png)
