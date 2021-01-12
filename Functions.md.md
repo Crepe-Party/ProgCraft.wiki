@@ -1,82 +1,82 @@
 # Content
 - [Content](#content)
 - [Functions for the movement](#functions-for-the-movement)
-  - [<ins>walk_forward](#inswalk_forward)
-  - [<ins>turn_right](#insturn_right)
-  - [<ins>turn_left](#insturn_left)
-  - [<ins>turn_back](#insturn_back)
-  - [<ins>gps_x](#insgps_x)
-  - [<ins>gps_y](#insgps_y)
-  - [<ins>is_clear_path](#insis_clear_path)
-  - [<ins>is_clear_right](#insis_clear_right)
-  - [<ins>is_clear_left](#insis_clear_left)
-  - [<ins>compass](#inscompass)
+  - [walk_forward](#walk_forward)
+  - [turn_right](#turn_right)
+  - [turn_left](#turn_left)
+  - [turn_back](#turn_back)
+  - [gps_x](#gps_x)
+  - [gps_y](#gps_y)
+  - [is_clear_path](#is_clear_path)
+  - [is_clear_right](#is_clear_right)
+  - [is_clear_left](#is_clear_left)
+  - [compass](#compass)
 - [Functions for interractions](#functions-for-interractions)
-  - [<ins>ask](#insask)
-  - [<ins>ask_number](#insask_number)
-  - [<ins>say](#inssay)
-  - [<ins>detection](#insdetection)
-  - [<ins>take](#instake)
-  - [<ins>drop](#insdrop)
-  - [<ins>count_object_on_map](#inscount_object_on_map)
+  - [ask](#ask)
+  - [ask_number](#ask_number)
+  - [say](#say)
+  - [detection](#detection)
+  - [take](#take)
+  - [drop](#drop)
+  - [count_object_on_map](#count_object_on_map)
 
 # Functions for the movement
 
-## <ins>walk_forward
+## walk_forward
 
 Effect   : Move Robert one square in front of him  
 Input    : any  
 Return   : any  
 
-## <ins>turn_right
+## turn_right
 
 Effect   : Rotate Robert to his right  
 Input    : any  
 Return   : any  
 
-## <ins>turn_left
+## turn_left
 
 Effect   : Rotate Robert to his left  
 Input    : any  
 Return   : any  
 
-## <ins>turn_back
+## turn_back
 
 Effect   : Rotate Robert around  
 Input    : any  
 Return   : any  
 
-## <ins>gps_x
+## gps_x
 
 Effect   : any  
 Input    : any  
 Return   : Robert's x position in `integer`  
 
-## <ins>gps_y
+## gps_y
 
 Effect   : any  
 Input    : any  
 Return   : Robert's y position in `integer`  
 
-## <ins>is_clear_path
+## is_clear_path
 
 Effect   : any  
 Input    : any  
 Return   : `true` if the square in front of Robert can be crossed, otherwise returns `false`  
 
-## <ins>is_clear_right
+## is_clear_right
 
 Effect   : any  
 Input    : any  
 Return   : `true` if the square in right of Robert can be crossed, otherwise returns `false`  
 
-## <ins>is_clear_left
+## is_clear_left
 
 Effect   : any  
 Input    : any  
 Return   : `true` if the square in right of Robert can be crossed, otherwise returns `false`  
 
-## <ins>compass
+## compass
 
 Effect   : any  
 Input    : any  
@@ -84,43 +84,43 @@ Return   : obert's direction. Possible values are `north`, `south`, `west` or `e
 
 # Functions for interractions
 
-## <ins>ask
+## ask
 
 Effect   : Robert ask a text to user by WhatsArbre  
 Input    : `Text`  
 Return   : any  
 
-## <ins>ask_number
+## ask_number
 
 Effect   : Robert ask a number to user by WhatsArbre  
 Input    : `Number`  
 Return   : any  
 
-## <ins>say
+## say
 
 Effect   : Robert say something by WhatsArbre  
 Input    : any  
 Return   : `Text`  
 
-## <ins>detection
+## detection
 
 Effect   : Return what is under Robert  
 Input    : any  
 Return   : `Object`  
 
-## <ins>take
+## take
 
 Effect   : Robert takes the object under him if there is one  
 Input    : any  
 Return   : any  
 
-## <ins>drop
+## drop
 
 Effect   : Robert drops the last object added to his inventory  
 Input    : any  
 Return   : any  
 
-## <ins>count_object_on_map
+## count_object_on_map
 
 Effect   : Counts the total number of objects on the map  
 Input    : any  
