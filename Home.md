@@ -1,7 +1,11 @@
 Welcome to the ProgCraft wiki!
 
+# User guide
+- **[Functions](functions)**
+
 # Project Documentation
 - **[Game Install](game-install)**
+
 ## Analyse :
 - **[Design model](Design-model)**
 - **[Class Diagram](Class-Diagram)**
