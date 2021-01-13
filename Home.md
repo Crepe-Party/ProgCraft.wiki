@@ -2,6 +2,7 @@ Welcome to the ProgCraft wiki!
 
 # User guide
 - **[Functions](functions)**
+- **[Basics Instructions](Basics-Instructions)**
 
 # Project Documentation
 - **[Game Install](game-install)**
