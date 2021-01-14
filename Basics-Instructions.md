@@ -82,7 +82,7 @@ elements.each do |element|
 end
 ```
 
-## time
+## times
 ```ruby
 # to execute a code 10 time
 10.times do
