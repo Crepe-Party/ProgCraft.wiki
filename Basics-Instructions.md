@@ -1,7 +1,8 @@
+# Standard
+
 ## comments
 
 Comments start with `#`
-
 ```ruby
 # This is a comments
 ```
@@ -70,6 +71,8 @@ end
 # and call it
 myfunction("parameter1", "parameter2")
 ```
+
+# Bonus
 
 ## each
 ```ruby
