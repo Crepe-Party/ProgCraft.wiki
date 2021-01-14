@@ -71,21 +71,3 @@ end
 # and call it
 myfunction("parameter1", "parameter2")
 ```
-
-# Bonus
-
-## each
-```ruby
-elements = ["M.Favre", "M.Chavey", "M.Carrel"]
-elements.each do |element|
-    # code
-end
-```
-
-## times
-```ruby
-# to execute a code 10 time
-10.times do
-    # code
-end
-```
