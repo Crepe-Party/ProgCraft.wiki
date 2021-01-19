@@ -126,7 +126,7 @@ class Product < UIElement
     end
 end
 ```
-Next we will define what should append when the data changes by using `update_data`
+Next we will define what should happen when the data changes by using `update_data`
 ```ruby
 class Product < UIElement
     include Listable
@@ -143,6 +143,7 @@ class Product < UIElement
     end
 end
 ```
+> Note that `update_data` will only be called if the data changed and not on every data list update
 
 Now we will create a list containing our products
 ```ruby
