@@ -27,7 +27,7 @@ Call     : walk_forward()
 Effect   : Move Robert one square in front of him  
 Input    : any  
 Return   : any  
-Example  : move robert by 4 squares
+Example  : Move robert by 4 squares
 ```ruby
 walk_forward()
 walk_forward()
