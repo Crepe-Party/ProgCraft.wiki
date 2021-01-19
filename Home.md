@@ -6,6 +6,7 @@ Welcome to the ProgCraft wiki!
 
 # Project Documentation
 - **[Game Install](game-install)**
+- **[Features](Features)**
 
 ## Analyse :
 - **[Design model](Design-model)**
