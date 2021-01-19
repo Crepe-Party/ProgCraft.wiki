@@ -59,19 +59,6 @@ turn_left()
 turn_left()
 ```
 
-## turn_back
-
-Call     : turn_back()  
-Effect   : Rotate Robert around  
-Input    : any  
-Return   : any  
-```ruby
-# Example : Turn around if path is not clear in front
-if(is_clear_path() == false)
-    turn_back()
-end
-```
-
 ## gps_x
 
 Call     : gps_x()  
@@ -192,7 +179,7 @@ say("Hello #{firstname}")
 Call     : detection()  
 Effect   : Return what is under Robert  
 Input    : any  
-Return   : `Object`  
+Return   : `String` name of object  
 ```ruby
 # Example : Take if robert is on an apple 
 if(detection() == "Apple")
