@@ -19,4 +19,5 @@ Welcome to the ProgCraft wiki!
 
 ## How to use
 - **[Create executable application](./Create-executable)**
-- **[UIElements](./UIElements-and-interface-building)**
+- **[Create instructions](./Instructions)**
+- **[Interface building](./UIElements-and-interface-building)**

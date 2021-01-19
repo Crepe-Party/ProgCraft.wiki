@@ -5,7 +5,12 @@ The base principle is that All UIElements are built using other UIElements.
 
 # How to use them
 ## Create a basic UIElement
-For this section, we will create a simple element containing a button that increments a counter when clicked
+For this section, we will create a simple element containing a button that increments a counter when clicked.
+
+It will look like that:
+
+![Counter element](./images/counter.png)
+
 1. Create the element class
 
     ```ruby
@@ -15,11 +20,12 @@ For this section, we will create a simple element containing a button that incre
     ___
 
 
-2. Build a text and a button
+2. Build a text and a button (and a background color)
 
     ```ruby
         class Counter < UIElement
             def build
+                self.background_color = Gosu::Color::GRAY
                 @sub_elements[:incr_text] = Text.new(@root, "0")
                 @sub_elements[:incr_button] = Button.new(@root, "Click me!")
             end
@@ -39,6 +45,7 @@ For this section, we will create a simple element containing a button that incre
     ```ruby
         class Counter < UIElement
             def build
+                self.background_color = Gosu::Color::GRAY
                 @sub_elements[:incr_text] = Text.new(@root, "0"){
                     @rectangle.assign(width: 200, height: 100)
                 }
@@ -58,11 +65,12 @@ For this section, we will create a simple element containing a button that incre
 
 4. Click event
 
-    To add a click event on a button, we have the `onclick` shorthand. But for this example we are going to use the full way.
+    To add a click event on a button, we have the `onclick` shorthand. But for this example we are going to use more generic `add_event` method.
 
     ```ruby
         class Counter < UIElement
             def build
+                self.background_color = Gosu::Color::GRAY
                 @sub_elements[:incr_text] = Text.new(@root, "0"){
                     @rectangle.assign(width: 200, height: 100)
                 }
@@ -71,7 +79,7 @@ For this section, we will create a simple element containing a button that incre
                 }
                 
                 val = 0
-                @sub_elements[:incr_button].add_event('mouse_down', {button: Gosu::MsLeft}) do
+                @sub_elements[:incr_button].add_event(:click) do
                     val += 1
                     @sub_elements[:incr_text].string = val
                 end
@@ -135,8 +143,8 @@ class Product < UIElement
         @sub_elements[:view_btn] = Button.new(@root, "View"){@rectangle.relative_to(x: @rectangle.width - 50).assign!(width: 50)}
     end
     def update_data new_data
-        @product_id = new_data['id']
-        @sub_element[:name].string = new_data['name']
+        @product_id = new_data[:id]
+        @sub_elements[:name].string = new_data[:name]
     end
     def list_constraint parent_rect
         Rectangle2.new(0, 0, parent_rect.width, 100)
@@ -159,6 +167,18 @@ class ProductsPage < UIElement
     end
 end
 ```
+Result:
+
+![Products list](./images/products_list.png)
 
 # How do they work (technical)
-they don't
+## Rendering
+The `render` method is called each frame on every UIElements recursively.  
+The result of the `render` calls is an array containing the `Drawable` UIElements.  
+The `draw` method is then called on each `Drawable` to actually draw on the screen.
+
+## Constraints
+Each UIElement stores the block passed in `contrain` as `@constraint`.  
+When a layout change is triggered, for example when the window is resized, the `@constraint` block is called to get the new `@rectangle` of the element.  
+The same is then done to all the sub elements recursively.  
+`apply_constraints` is the method used to refresh the layout of a UIElement and its sub elements.
