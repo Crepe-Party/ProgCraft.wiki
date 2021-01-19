@@ -14,7 +14,7 @@ Welcome to the ProgCraft wiki!
 - **[Feasibility study](Feasibility-study)**
 
 ## Conception
-- **[JSON examples](./JSON-examples)**
+- **[Map JSON examples](./JSON-examples)**
 - **[Technical choices](./Technical-Choices)**
 
 ## How to use
