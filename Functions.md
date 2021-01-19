@@ -4,7 +4,6 @@
   - [walk_forward](#walk_forward)
   - [turn_right](#turn_right)
   - [turn_left](#turn_left)
-  - [turn_back](#turn_back)
   - [gps_x](#gps_x)
   - [gps_y](#gps_y)
   - [is_clear_path](#is_clear_path)
@@ -27,8 +26,8 @@ Call     : walk_forward()
 Effect   : Move Robert one square in front of him  
 Input    : any  
 Return   : any  
-Example  : Move robert by 4 squares
 ```ruby
+# Example : Move Robert by 4 squares
 walk_forward()
 walk_forward()
 walk_forward()
@@ -53,23 +52,10 @@ Call     : turn_left()
 Effect   : Rotate Robert to his left  
 Input    : any  
 Return   : any  
-Example  : Turn around
 ```ruby
+# Example : Turn around
 turn_left()
 turn_left()
-```
-
-## turn_back
-
-Call     : turn_back()  
-Effect   : Rotate Robert around  
-Input    : any  
-Return   : any  
-Example  : Turn around if path is not clear in front
-```ruby
-if(is_clear_path() == false)
-    turn_back()
-end
 ```
 
 ## gps_x
@@ -78,8 +64,8 @@ Call     : gps_x()
 Effect   : any  
 Input    : any  
 Return   : Robert's x position in `integer`  
-Example  : Say robert's position
 ```ruby
+# Example : Say Robert's position
 posx = gps_x()
 say("Robert x position is : #{posx}")
 ```
@@ -90,8 +76,8 @@ Call     : gps_y()
 Effect   : any  
 Input    : any  
 Return   : Robert's y position in `integer`  
-Example  : Say robert's position
 ```ruby
+# Example : Say Robert's position
 posy = gps_y()
 say("Robert x position is : #{posy}")
 ```
@@ -102,8 +88,8 @@ Call     : is_clear_path()
 Effect   : any  
 Input    : any  
 Return   : `true` if the square in front of Robert can be crossed, otherwise returns `false`  
-Example  : Move forward while path in front is clear
 ```ruby
+# Example : Move forward while path in front is clear
 while(is_clear_path() == true)
     walk_forward()
 end
@@ -115,8 +101,8 @@ Call     : is_clear_right()
 Effect   : any  
 Input    : any  
 Return   : `true` if the square in right of Robert can be crossed, otherwise returns `false`  
-Example  : Turn right if path is clear
 ```ruby
+# Example : Turn right if path is clear
 if(is_clear_right() == true)
     turn_right()
 end
@@ -128,8 +114,8 @@ Call     : is_clear_left()
 Effect   : any  
 Input    : any  
 Return   : `true` if the square in right of Robert can be crossed, otherwise returns `false`  
-Example  : Turn left if path is clear
 ```ruby
+# Example : Turn left if path is clear
 if(is_clear_left() == true)
     turn_left()
 end
@@ -141,8 +127,8 @@ Call     : compass()
 Effect   : any  
 Input    : any  
 Return   : Robert's direction. Possible values are `north`, `south`, `west` or `east`  
-Example  : Say Robert direction
 ```ruby
+# Example : Say Robert direction
 say("Robert look at #{compass()}")
 ```
 
@@ -152,11 +138,11 @@ say("Robert look at #{compass()}")
 
 Call     : ask(`String`)  
 Effect   : Robert ask a text to user by WhatsArbre  
-Input    : `String`
+Input    : `String`  
 Return   : any  
-Example  : Robert ask and say your name
 ```ruby
-firstname = ask(`What is your name ?`)
+# Example : Robert ask and say your name
+firstname = ask("What is your name ?")
 say("Hello #{firstname}")
 ```
 
@@ -166,9 +152,9 @@ Call     : ask_number(`String`)
 Effect   : Robert ask a number to user by WhatsArbre  
 Input    : `String`  
 Return   : any  
-Example  : Robert ask how many step do you want that he does
 ```ruby
-step = ask_number(`How many step do you want ?`)
+# Example : Robert ask how many step do you want that he does
+step = ask_number("How many step do you want ?")
 while(step >= 0)
     walk_forward()
     step -= 1
@@ -181,9 +167,9 @@ Call     : say(`String`)
 Effect   : Robert say something by WhatsArbre  
 Input    : any  
 Return   : `String`  
-Example  : Robert greets you
 ```ruby
-firstname = ask(`What is your name ?`)
+# Example  : Robert greets you
+firstname = ask("What is your name ?")
 say("Hello #{firstname}")
 ```
 
@@ -192,10 +178,10 @@ say("Hello #{firstname}")
 Call     : detection()  
 Effect   : Return what is under Robert  
 Input    : any  
-Return   : `Object`  
-Example  : Take if robert is on an apple 
+Return   : `String` name of object  
 ```ruby
-if(detection == "Apple")
+# Example : Take if Robert is on an apple 
+if(detection() == "Apple")
     take()
 end
 ```
@@ -206,8 +192,8 @@ Call     : take()
 Effect   : Robert takes the object under him if there is one  
 Input    : any  
 Return   : any  
-Example  : Take if robert is on an apple 
 ```ruby
+# Example : Take if Robert is on an apple 
 if(detection == "Apple")
     take()
 end
@@ -219,8 +205,8 @@ Call     : drop()
 Effect   : Robert drops the last object added to his inventory  
 Input    : any  
 Return   : any  
-Example  : Drop a number of items asked by player
 ```ruby
+# Example : Drop a number of items asked by player
 count = ask_number(`How many object do you want drop ?`)
 while(step >= 0)
     drop()
