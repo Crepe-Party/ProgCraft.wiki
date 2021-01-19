@@ -4,7 +4,6 @@
   - [walk_forward](#walk_forward)
   - [turn_right](#turn_right)
   - [turn_left](#turn_left)
-  - [turn_back](#turn_back)
   - [gps_x](#gps_x)
   - [gps_y](#gps_y)
   - [is_clear_path](#is_clear_path)
@@ -28,7 +27,7 @@ Effect   : Move Robert one square in front of him
 Input    : any  
 Return   : any  
 ```ruby
-# Example : Move robert by 4 squares
+# Example : Move Robert by 4 squares
 walk_forward()
 walk_forward()
 walk_forward()
@@ -66,7 +65,7 @@ Effect   : any
 Input    : any  
 Return   : Robert's x position in `integer`  
 ```ruby
-# Example : Say robert's position
+# Example : Say Robert's position
 posx = gps_x()
 say("Robert x position is : #{posx}")
 ```
@@ -78,7 +77,7 @@ Effect   : any
 Input    : any  
 Return   : Robert's y position in `integer`  
 ```ruby
-# Example : Say robert's position
+# Example : Say Robert's position
 posy = gps_y()
 say("Robert x position is : #{posy}")
 ```
@@ -181,7 +180,7 @@ Effect   : Return what is under Robert
 Input    : any  
 Return   : `String` name of object  
 ```ruby
-# Example : Take if robert is on an apple 
+# Example : Take if Robert is on an apple 
 if(detection() == "Apple")
     take()
 end
@@ -194,7 +193,7 @@ Effect   : Robert takes the object under him if there is one
 Input    : any  
 Return   : any  
 ```ruby
-# Example : Take if robert is on an apple 
+# Example : Take if Robert is on an apple 
 if(detection == "Apple")
     take()
 end
