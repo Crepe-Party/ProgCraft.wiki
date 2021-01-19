@@ -41,8 +41,8 @@ Call     : turn_right()
 Effect   : Rotate Robert to his right  
 Input    : any  
 Return   : any  
-Example  : Turn around
 ```ruby
+# Example : Turn around
 turn_right()
 turn_right()
 ```
