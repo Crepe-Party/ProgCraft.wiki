@@ -1,7 +1,7 @@
 # Create an executable application
 First step install ocra gem.  
 
-## To create an exe of editor with robert.ico
+## To create an exe of game with robert.ico
 - open a command line on root of project
 ```
 ocra game.rb --dll ruby_builtin_dlls/libssp-0.dll --dll ruby_builtin_dlls/libgmp-10.dll --dll ruby_builtin_dlls/libgcc_s_seh-1.dll --dll ruby_builtin_dlls/libwinpthread-1.dll --icon robert.ico --windows
