@@ -1,8 +1,13 @@
 Welcome to the ProgCraft wiki!
 
 # User guide
-- **[Functions](functions)**
-- **[Basics Instructions](Basics-Instructions)**
+- **[Instructions](Functions)**
+- **[Syntax](Syntax)**
+
+# Developer guide
+- **[Create executable application](./Create-executable)**
+- **[Create instructions](./Create-instructions)**
+- **[Interface building](./UIElements-and-interface-building)**
 
 # Project Documentation
 - **[Game Install](game-install)**
@@ -16,8 +21,3 @@ Welcome to the ProgCraft wiki!
 ## Conception
 - **[Map JSON examples](./JSON-examples)**
 - **[Technical choices](./Technical-Choices)**
-
-## How to use
-- **[Create executable application](./Create-executable)**
-- **[Create instructions](./Instructions)**
-- **[Interface building](./UIElements-and-interface-building)**

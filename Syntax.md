@@ -1,4 +1,6 @@
-# Standard
+# Syntax basics
+
+> ProgCraft programs are written in vanilla Ruby so most features are available. [Ruby documentation](https://ruby-doc.org/)
 
 ## comments
 

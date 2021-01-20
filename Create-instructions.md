@@ -1,4 +1,4 @@
-# Create a custom instruction
+# Create custom instructions
 
 To add a student-callable instruction, you must define a method in a file inside `/MyFunctions`
 

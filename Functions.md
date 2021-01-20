@@ -1,4 +1,5 @@
-# Content
+> ProgCraft programs are written in vanilla Ruby so most features are available. [Ruby documentation](https://ruby-doc.org/)
+
 - [Content](#content)
 - [Functions for the movement](#functions-for-the-movement)
   - [walk_forward](#walk_forward)
